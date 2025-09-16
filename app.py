@@ -67,6 +67,7 @@ def update(sno):
     employee = Employee.query.filter_by(sno=sno).first()
     return render_template("update.html", employee=employee)
 
+#This is changed
 
 if __name__ == '__main__':
     app.run(debug=True)
